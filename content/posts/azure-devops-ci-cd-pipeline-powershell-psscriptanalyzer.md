@@ -23,7 +23,7 @@ Who doesn't like a neat PowerShell script? I do! So I always want to make sure t
 
 The module must pass these rules before it gets uploaded to the [PowerShell Gallery](https://www.powershellgallery.com/packages/Office365MailAliases). I was able to do this by using an Azure DevOps Build Pipeline (no longer available).
 
-The link redirects you to a successful build that shows you how this works. (Also notice how it grabs the Build ID and uses it as a release version of the module in the [PowerShell Gallery](https://www.powershellgallery.com/packages/Office365MailAliases)!)
+Each successful build grabbed its Build ID and used it as the release version of the module in the [PowerShell Gallery](https://www.powershellgallery.com/packages/Office365MailAliases).
 
 ## Release
 
