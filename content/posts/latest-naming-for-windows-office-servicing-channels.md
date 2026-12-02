@@ -17,6 +17,6 @@ Lost track of the service channel naming of Windows and Office Servicing? Is it 
 >
 > ### Office 365:
 >
-> Ready: Semi-Annual Channel (Targeted) (Or [Targeted Release](http://Ready: Semi-Annual Channel (Targeted) Ready for Business: Semi-Annual Channel)) Ready for Business: Semi-Annual Channel (Or [Standard Release](http://Ready: Semi-Annual Channel (Targeted) Ready for Business: Semi-Annual Channel))
+> Ready: Semi-Annual Channel (Targeted) (Or Targeted Release) Ready for Business: Semi-Annual Channel (Or Standard Release)
 
 **Last update**: recently... :) Every day is a new day to change these again, so stay tuned!

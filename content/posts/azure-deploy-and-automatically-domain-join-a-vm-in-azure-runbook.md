@@ -9,7 +9,7 @@ cover:
   alt: ""
 ---
 
-I was looking for a way to deploy and automatically domain join a VM in Azure. The solution was quite simple: Azure Automation. I found [the blog post of DexterPOSH](http://www.dexterposh.com/2014/10/azure-automation-deploy-domain-join-vm.html "Deploy a Windows 10 VM (Server Tech Preview) & domain join") very useful, but the script doesn't work for me. Follow the steps on his blog and use this script below. I'll update this post if I find some improvements.
+I was looking for a way to deploy and automatically domain join a VM in Azure. The solution was quite simple: Azure Automation. I found [the blog post of DexterPOSH](https://web.archive.org/web/20150201065909/http://www.dexterposh.com/2014/10/azure-automation-deploy-domain-join-vm.html "Deploy a Windows 10 VM (Server Tech Preview) & domain join") very useful, but the script doesn't work for me. Follow the steps on his blog and use this script below. I'll update this post if I find some improvements.
 
 **Don't forget to update the domain in the Add-Computer part.** To-Do list: - Custom static IP as variable.
 

@@ -68,7 +68,7 @@ It's a wrap! Thanks for reading this blog post. Let me know if you have any ques
 
 ## Script 1 - DSC_AD_Domain.ps1
 
-This script was originally [written by Michael Green](https://www.powershellgallery.com/packages/DomainControllerConfig/0.3.1/DisplayScript) and modified by me.
+This script was originally [written by Michael Green](https://www.powershellgallery.com/packages/DomainControllerConfig/0.3.1) and modified by me.
 
 ```powershell
 configuration DSC_AD_Domain

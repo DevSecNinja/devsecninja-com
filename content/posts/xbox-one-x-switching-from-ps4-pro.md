@@ -71,7 +71,7 @@ HDMI-CEC support doesn't work well for me. When I started the PS4 Pro, my TV swi
 
 With Xbox One X, this is limited to powering on my TV/receiver without switching to the HDMI input of the Xbox.
 
-Looks like I'm not the only one, as this [HDMI-CEC Support Uservoice Request](https://xbox.uservoice.com/forums/251650-console-hardware-accessories/suggestions/6033181-add-hdmi-cec-support-to-xbox-one) is backed by 4.000+ votes.
+Looks like I'm not the only one, as this [HDMI-CEC Support Uservoice Request](https://web.archive.org/web/20170707222737/https://xbox.uservoice.com/forums/251650-console-hardware-accessories/suggestions/6033181-add-hdmi-cec-support-to-xbox-one) is backed by 4.000+ votes.
 
 Achievements are not working for me in Forza Motorsport 7.
 

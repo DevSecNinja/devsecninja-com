@@ -61,8 +61,6 @@ Some people might wonder why I picked the Gigabyte Aorus graphics card, because 
 
 HDMI over UTP allows you to extend your HDMI signal over UTP. I use this to connect my monitor and both my television in the living room and the bedroom to my centralized PC. To get this to work, you need a high quality UTP CAT6 or higher cable and a UTP to HDMI converter. DIGITUS sells some great models such as the DIGITUS DS-55203 and the DIGITUS DS-55101 in case you need more range. I have both of them.
 
-![](https://www.digitus.info/portalthumbs/med/Front/RGB/DS55203_4016032435006_Front_RGB.jpg)
-
 DIGITUS DS-55203
 
 To control the game PC from both the living and bedroom, I'm using the Logitech K400 and a K400 Plus.

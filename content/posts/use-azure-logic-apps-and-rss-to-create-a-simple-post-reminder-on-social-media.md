@@ -23,7 +23,7 @@ Let me show you how to set this up.
   - I'm using a Visual Studio Enterprise license, but a trial or Pay-As-You-Go Subscription will do just fine.
   - Based on the cost history, this Azure Logic App construction seems to cost around € 0,00 and € 0,08.
 - **An RSS Feed from a site like WordPress**
-  - To get the URL to your RSS feed, try yourdomain.com/feed or feed.xml. My WordPress.com blog is hosting an RSS feed on https://DevSecNinja.com/feed/.
+  - To get the URL to your RSS feed, try yourdomain.com/feed or feed.xml. My WordPress.com blog is hosting an RSS feed on `https://DevSecNinja.com/feed/`. This blog's feed is now [devsecninja.com/index.xml](https://devsecninja.com/index.xml).
 - **A Social Media account like Twitter**
   - You need to setup a connection between Azure Logic Apps and Twitter. Just follow the instructions in the blog post to get you started.
 

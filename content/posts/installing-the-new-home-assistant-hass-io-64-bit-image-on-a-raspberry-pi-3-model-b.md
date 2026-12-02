@@ -28,10 +28,10 @@ Home Assistant recently [announced a brand new image of Hass.IO running on HassO
 3. Open Etcher, open the image file you just downloaded and select the SD card.
 4. Hit the Flash button! ![Shows the Etcher application with the image and SDHC card selected](/images/2018/07/etcher-1.png)
 5. Wait until it's completed. It took me a couple of minutes.
-6. Optional - If you want to setup WiFi or set a static IP: On a USB stick, create the `network/my-network` file and follow the [howto from ](https://github.com/home-assistant/hassos/blob/dev/Documentation/network.md) [HassOS](https://github.com/home-assistant/hassos/blob/dev/Documentation/network.md).
+6. Optional - If you want to setup WiFi or set a static IP: On a USB stick, create the `network/my-network` file and follow the [howto from ](https://github.com/home-assistant/operating-system/blob/b0d113d7bbc0d37c65324e29b1817cac4b814083/Documentation/network.md) [HassOS](https://github.com/home-assistant/operating-system/blob/b0d113d7bbc0d37c65324e29b1817cac4b814083/Documentation/network.md).
 7. Safely remove the SD card (and optional USB stick) from the computer.
 8. Insert the SD card (and optional USB stick) into the Raspberry Pi and turn it on. Make sure you connect the LAN cable if you don't use WiFi! On first boot, it downloads the latest version of Home Assistant which takes about 20 minutes.
 9. This gives you enough time to remove Etcher from your PC if you don't need it anymore.
-10. You can now check your router/DHCP server to find the IP address of the Raspberry Pi. You can also reach the Raspberry Pi at [http://hassio.local:8123](http://hassio.local:8123/).
+10. You can now check your router/DHCP server to find the IP address of the Raspberry Pi. You can also reach the Raspberry Pi at `http://hassio.local:8123`.
 
 In the next blog post, we will take about configuring Home Assistant in Hass.io with the new Raspberry Pi 3 Model B+. Cheers!

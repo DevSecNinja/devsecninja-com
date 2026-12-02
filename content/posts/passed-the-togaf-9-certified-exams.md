@@ -23,7 +23,7 @@ You can combine both exams which requires you to take both exams at once.
 
 You have 60 minutes to complete Part 1 of the exam and 90 minutes to complete Part 2.
 
-If you live in one of the ESL Countries [specified on the TOGAF site](https://certification.opengroup.org/examinations/esl-countries), you get an [additional 30 minutes for Part 1 and 30 minutes for Part 2](https://certification.opengroup.org/examinations#ESL).
+If you live in one of the ESL Countries [specified on the TOGAF site](https://certification.opengroup.org/examinations/esl-countries), you get an [additional 30 minutes for Part 1 and 30 minutes for Part 2](https://web.archive.org/web/20190331201952/https://certification.opengroup.org/examinations#ESL).
 
 ![TOGAF Certification Pyramid](/images/2019/03/firefox_2019-03-14_12-56-36.png)
 

@@ -39,7 +39,7 @@ Yesterday (Saturday 20-03-2016) I passed the Azure 70-533 (Implementing Microsof
   - **Microsoft Press Books**
     - If you are an MCP, don't forget to use your MCP Voucher: [Exam Ref 70-533 Implementing Microsoft Azure Infrastructure Solutions](https://www.microsoftpressstore.com/store/exam-ref-70-533-implementing-microsoft-azure-infrastructure-9780735697065)
   - **CloudThat**
-    - [Azure Certification Boot Camp for Exam 70-533](http://www.cloudthat.in/course/azure-certification-boot-camp-for-exam-70-533/)
+    - [Azure Certification Boot Camp for Exam 70-533](https://web.archive.org/web/20160311095217/http://www.cloudthat.in/course/azure-certification-boot-camp-for-exam-70-533/)
   - **MeasureUp**
     - My employer has a contract with MeasureUp. We can use the MeasureUp Practice Exams to check if we are ready to take the exam.
   - **Exam changes as of March 10, 2016**

@@ -15,7 +15,7 @@ When I lock my laptop, the sounds switches from the receiver to my internal spea
 
 When I unlock my laptop, the sound switches back but the Spotify application doesn't play any sound.
 
-Closing the application doesn't solve this problem, because the application will crash and I have to use the Task Manager to force the application to close. I made a PowerShell function that I've added to my PowerShell profile. https://gist.github.com/jvravensberg/302a3de8dbc92b54812afc408f5c43ec The Restart-Spotify function looks for any process that ends with "spotify" and stops the process.
+Closing the application doesn't solve this problem, because the application will crash and I have to use the Task Manager to force the application to close. I made a PowerShell function that I've added to my PowerShell profile. `https://gist.github.com/jvravensberg/302a3de8dbc92b54812afc408f5c43ec` (no longer available) The Restart-Spotify function looks for any process that ends with "spotify" and stops the process.
 
 When all the processes are killed, a new instance of Spotify will be opened and the PowerShell console will close itself.
 

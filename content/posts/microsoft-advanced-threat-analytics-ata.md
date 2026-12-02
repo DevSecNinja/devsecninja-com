@@ -9,4 +9,4 @@ cover:
   alt: ""
 ---
 
-A very helpful course from Christopher Chapman and Yuri Diogenes. Must see if you want to learn more about Microsoft Advanced Threat Analytics (ATA) and best of all: it's a free course from the Microsoft Virtual Academy! [Enterprise Mobility Suite: Beyond "Bring Your Own Device"](https://www.youtube.com/watch?v=vmrg9Gt9ljw)
+A very helpful course from Christopher Chapman and Yuri Diogenes. Must see if you want to learn more about Microsoft Advanced Threat Analytics (ATA) and best of all: it's a free course from the Microsoft Virtual Academy! [Enterprise Mobility Suite: Beyond "Bring Your Own Device"](https://web.archive.org/web/20200521193252/https://www.youtube.com/watch?v=vmrg9Gt9ljw)
