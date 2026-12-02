@@ -39,4 +39,5 @@ jobs:
       # renovate: datasource=crate depName=lychee
       lychee-version: "0.24.2"
       # Root-relative image links (/images/...) resolve from Hugo's static/.
-      args: --root-dir ${{ github.workspace }}/static
+      # lychee-action evaluates args in a shell; github.workspace is empty here.
+      args: --root-dir "$GITHUB_WORKSPACE/static"
