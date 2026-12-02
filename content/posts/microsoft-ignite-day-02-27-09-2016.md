@@ -30,7 +30,7 @@ Day 2 of the Microsoft Ignite conference at Atlanta started early for us at 9:00
   - Interesting session with lots of deployment tips and tricks.
 - **Windows Containers**
   - Containers are slowly introduced to the public with Windows Server 2016. This is definitely something that I'll work on in my home lab shortly.
-  - Docker Images can be found at hub.docker.com. E.g. use [the Microsoft/IIS docker image](https://hub.docker.com/r/microsoft/iis/) to create container with IIS.
+  - Docker Images can be found at hub.docker.com. E.g. use [the Microsoft/IIS docker image](https://web.archive.org/web/20170203064653/https://hub.docker.com/r/microsoft/iis/) to create container with IIS.
   - The presentation slides are shared [with docs.com](https://docs.com/taylorbrown/1326/windows-containers-ignite).
 
 Between all the sessions I took some time to work with my home lab in Azure and get some hands-on experience with all the new features. You can sit outside in the sun in comfortable seats if you want. I also took some time to visit all the stands in the expo.

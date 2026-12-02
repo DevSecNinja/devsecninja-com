@@ -25,7 +25,7 @@ You can definitely do this with PowerShell. I think it would've saved me some ti
 
 As I couldn't find something a Teams client API that I could use with Python, I'm using the log files of the Teams client to discover the state of the client.
 
-It's not something I would recommend for a mass roll-out, but it does the job for me until Microsoft fixes this. ([Vote for this UserVoice please](https://microsoftteams.uservoice.com/forums/555103-public/suggestions/32624690-turn-off-message-preview-in-notification-toast)!) Also please be aware that this is my second Python script and it might require improvement. :) It loops through the _logs.txt_ file and searches for the "Available -> NewActivity" string.
+It's not something I would recommend for a mass roll-out, but it does the job for me until Microsoft fixes this. ([Vote for this UserVoice please](https://web.archive.org/web/20190823073600/https://microsoftteams.uservoice.com/forums/555103-public/suggestions/32624690-turn-off-message-preview-in-notification-toast)!) Also please be aware that this is my second Python script and it might require improvement. :) It loops through the _logs.txt_ file and searches for the "Available -> NewActivity" string.
 
 If it finds that string, it means that the Teams client is receiving a message. (E.g. a private message or a message in a channel).
 

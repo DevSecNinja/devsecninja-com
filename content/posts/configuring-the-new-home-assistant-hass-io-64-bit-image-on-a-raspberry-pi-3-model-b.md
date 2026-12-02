@@ -11,9 +11,9 @@ cover:
   alt: ""
 ---
 
-My [last blog post](http://DevSecNinja.com/2018/07/20/installing-the-new-home-assistant-hass-io-64-bit-image-on-a-raspberry-pi-3-model-b/) was all about getting Hass.io (or HassIO) installed on the new Raspberry Pi 3 Model B+.
+My [last blog post](https://devsecninja.com/2018/07/20/installing-the-new-home-assistant-hass.io-64-bit-image-on-a-raspberry-pi-3-model-b/) was all about getting Hass.io (or HassIO) installed on the new Raspberry Pi 3 Model B+.
 
-This guide starts [right where we left](http://DevSecNinja.com/2018/07/20/installing-the-new-home-assistant-hass-io-64-bit-image-on-a-raspberry-pi-3-model-b/) off: configuring Home Assistant to work with the configuration files we already have from Home Assistant running on Raspbian.
+This guide starts [right where we left](https://devsecninja.com/2018/07/20/installing-the-new-home-assistant-hass.io-64-bit-image-on-a-raspberry-pi-3-model-b/) off: configuring Home Assistant to work with the configuration files we already have from Home Assistant running on Raspbian.
 
 Below are the steps I took in a nutshell.
 

@@ -15,7 +15,7 @@ In 2015, LastPass was sold to LogMeIn.
 
 It didn't feel good, but it wasn't a deal breaker for me.
 
-Recent security issues issues like [this one](https://www.forbes.com/sites/daveywinder/2019/09/16/google-warns-lastpass-users-were-exposed-to-last-password-credential-leak/) or [this one](https://www.pcworld.com/article/3184153/lastpass-fixes-serious-password-leak-vulnerabilities.html) made me freak out a bit.
+Recent security issues issues like [this one](https://web.archive.org/web/20191216043149/https://www.forbes.com/sites/daveywinder/2019/09/16/google-warns-lastpass-users-were-exposed-to-last-password-credential-leak/) or [this one](https://web.archive.org/web/20191015091852/https://www.pcworld.com/article/3184153/lastpass-fixes-serious-password-leak-vulnerabilities.html) made me freak out a bit.
 
 Last but not least, the parent company of LastPass - LogMeIn - sold itself to private equity firms.
 
@@ -49,7 +49,7 @@ LastPass offers a very rich feature set, so I wanted to make sure that I capture
 
 I've been a LastPass Premium/Family user for 5 years now and while I'm happy with their services, I also feel that they can do more on innovation and improving the product. The Edge Chromium extension isn't as stable as I would like to see and isn't as polished as 1Password.
 
-You might have seen that the table above lists a `~` with the 'Servers hosted in Europe' requirement. LastPass offers the option to store your vault in Europe as [mentioned on their support page](https://support.logmeininc.com/lastpass/help/where-is-my-lastpass-enterprise-vault-data-stored). Account data will still be hosted in both the United States and Europe, but it isn't in a separate tenant like 1Password does. I will dive deeper into this in the next chapter.
+You might have seen that the table above lists a `~` with the 'Servers hosted in Europe' requirement. LastPass offers the option to store your vault in Europe as [mentioned on their support page](https://web.archive.org/web/20191220051709/https://support.logmeininc.com/lastpass/help/where-is-my-lastpass-enterprise-vault-data-stored). Account data will still be hosted in both the United States and Europe, but it isn't in a separate tenant like 1Password does. I will dive deeper into this in the next chapter.
 
 ## 1Password
 

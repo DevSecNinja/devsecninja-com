@@ -69,7 +69,7 @@ The module contains various cmdlets you can use. Have a look! Want to contribute
 
 Feel free to open up a Pull Request!
 
-The project is hosted on a [public GitHub repository](https://github.com/DevSecNinja/Office365AliasModule).
+The project is hosted on a public GitHub repository (no longer available).
 
 This project is integrated with a complete CI/CD pipeline that automatically tests, builds and releases to the PowerShell Gallery!
 

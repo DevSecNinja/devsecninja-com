@@ -13,4 +13,4 @@ This video, presented by Mark Russinovich and Matt McSpirit, gives you a great
 
 {{< youtube YoA_MMlGPRc >}}
 
-Don't forget to subscribe to the [Microsoft Mechanics YouTube Channel](https://www.youtube.com/channel/UCJ9905MRHxwLZ2jeNQGIWxA).
+Don't forget to subscribe to the [Microsoft Mechanics YouTube Channel](https://web.archive.org/web/20160214162004/https://www.youtube.com/channel/UCJ9905MRHxwLZ2jeNQGIWxA).

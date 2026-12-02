@@ -33,9 +33,9 @@ But the IKEA desk is quite standard and doesn't seem very reliable.
 
 ## Jarvis Standing Desk
 
-A couple of months later I found out that [Jaswig in Belgium](http://www.jaswig.be) started shipping the Jarvis Standing Desks with bamboo tops.
+A couple of months later I found out that [Jaswig in Belgium](https://web.archive.org/web/20180103235656/http://www.jaswig.be) started shipping the Jarvis Standing Desks with bamboo tops.
 
-This was exactly what I wanted! A modern frame which is rock solid, a good looking table top and number 1 pick by [The Wirecutter](https://thewirecutter.com/reviews/best-standing-desk/). I've started a conversation with Henri from Jaswig and a couple of days later, the Standing Desk arrived.
+This was exactly what I wanted! A modern frame which is rock solid, a good looking table top and number 1 pick by [The Wirecutter](https://web.archive.org/web/20180118021922/https://thewirecutter.com/reviews/best-standing-desk/). I've started a conversation with Henri from Jaswig and a couple of days later, the Standing Desk arrived.
 
 It was well packed and took me a couple of hours to install.
 

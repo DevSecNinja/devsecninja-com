@@ -60,4 +60,4 @@ You can now discover the bulb with deCONZ._
 
 ## Good bye
 
-So long, Philips Hue and Xiaomi Aqara Bridge! ![Image](https://pbs.twimg.com/media/EAd-pqBX4AEoenp?format=jpg&name=4096x4096)
+So long, Philips Hue and Xiaomi Aqara Bridge!
