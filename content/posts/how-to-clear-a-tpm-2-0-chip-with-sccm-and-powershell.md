@@ -21,4 +21,4 @@ You need to reboot the computer after running this script and it will give a UEF
 
 You could experiment with the "NoPPIclear" TPM setting to disable this physical presence feature next time you deploy a computer.
 
-Your Task Sequence should look like this: - Run the PowerShell script from the URL above - Restart Computer (You will see the Physical Clearance prompt after the reboot) - Enable BitLocker Task
+My Task Sequence looked like this: - Run the TPM clear script mentioned above - Restart Computer (You will see the Physical Clearance prompt after the reboot) - Enable BitLocker Task
