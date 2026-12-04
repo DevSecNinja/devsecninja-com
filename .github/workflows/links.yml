@@ -16,6 +16,7 @@ on:
       - "**.md"
       - "**.html"
       - "lychee.toml"
+      - ".lycheeignore"
       - ".github/workflows/links.yml"
   schedule:
     - cron: "23 5 * * 1"
@@ -30,7 +31,7 @@ concurrency:
 
 jobs:
   links:
-    uses: DevSecNinja/.github/.github/workflows/links.yml@6917c6c616e619ff3d9ebe4de1339ad933f2000f # v5.2.0
+    uses: DevSecNinja/.github/.github/workflows/links.yml@7f47ce5a0a00e8c36357e547fd66e5dac102f072 # v5.3.0
     permissions:
       contents: read
       # Only the scheduled job uses it, for the broken-links issue.
@@ -39,5 +40,4 @@ jobs:
       # renovate: datasource=crate depName=lychee
       lychee-version: "0.24.2"
       # Root-relative image links (/images/...) resolve from Hugo's static/.
-      # lychee-action evaluates args in a shell; github.workspace is empty here.
-      args: --root-dir "$GITHUB_WORKSPACE/static"
+      root-dir: static
