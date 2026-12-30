@@ -65,8 +65,11 @@ jobs:
           # renovate: datasource=github-releases depName=jdx/mise
           version: 2026.12.6
 
+      # actionlint 1.7.12 (the latest release) doesn't know the GA ubuntu-26.04
+      # runner labels yet (rhysd/actionlint#682). Ignore only that error, like
+      # DevSecNinja/.github's lint.yml; drop it once actionlint knows them.
       - name: Run actionlint
-        run: mise exec -- actionlint
+        run: mise exec -- actionlint -ignore 'label "ubuntu-26\.04(-arm)?" is unknown'
 
   gitleaks:
     name: gitleaks
