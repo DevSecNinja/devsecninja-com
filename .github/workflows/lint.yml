@@ -25,7 +25,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       - name: Check formatting with dprint
         run: mise exec -- dprint check
@@ -44,7 +44,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       - name: Check YAML formatting
         run: find . \( -name '*.yaml' -o -name '*.yml' \) -print0 | xargs -0 mise exec -- yamlfmt -lint
@@ -63,7 +63,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       # actionlint 1.7.12 (the latest release) doesn't know the GA ubuntu-26.04
       # runner labels yet (rhysd/actionlint#682). Ignore only that error, like
@@ -91,7 +91,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       - name: Run gitleaks
         env:
@@ -118,7 +118,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       - name: Run shellcheck
         run: find . -name '*.sh' -print0 | xargs -0 --no-run-if-empty mise exec -- shellcheck
@@ -137,7 +137,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       - name: Run shfmt
         run: find . -name '*.sh' -print0 | xargs -0 --no-run-if-empty mise exec -- shfmt --diff
@@ -156,7 +156,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       - name: Run yamllint
         run: find . \( -name '*.yaml' -o -name '*.yml' \) -print0 | xargs -0 mise exec -- yamllint
@@ -178,7 +178,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       - name: Run zizmor
         run: mise exec -- zizmor --format sarif . > zizmor.sarif
@@ -205,7 +205,7 @@ jobs:
         with:
           install: true
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.6
+          version: 2026.12.12
 
       - name: Build with Hugo
         env:
